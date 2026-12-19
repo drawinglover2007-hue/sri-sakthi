@@ -1,0 +1,8 @@
+name = "sreesakthi"
+main = "dist/server/index.js"
+compatibility_date = "2026-01-01"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "sreesakthi-dby"
+database_id = "77770fee-e11e-451d-b469-a584edf41627"
